@@ -2,6 +2,11 @@ import java.util.Scanner;
 
 public class App {
 
+    public static void sum(int a, int b){
+
+        System.out.println(a+b);
+
+    }
     public static void main(String[] args) throws Exception {
         int x = 5;
         double y = 3.4;
@@ -15,23 +20,31 @@ public class App {
         System.out.println(s);
 
         Scanner s1 = new Scanner(System.in);
-        System.out.println("Enter your name:");
-        String userName = s1.nextLine();
-        System.out.println("hello " + userName);
-
-        System.out.println("Enter your favorite number:");
-        int favNum = s1.nextInt();
-        System.out.println("Your favorite number is " + favNum);
-
-        System.out.println("Enter your GPA:");
-        double GPA = s1.nextDouble();
-        System.out.println("Your GPA is " + GPA);
-
-        System.out.println("Enter your last name:");
-        s1.nextLine();
-        String lastName = s1.nextLine();
-        System.out.println("Your last name is " + lastName);
         s1.close();
 
+        System.out.println(Math.abs(-4));
+        System.out.println(Math.pow(4,4));
+
+        System.out.println(Math.random());//0-1 not including 1
+        System.out.println((int)(Math.random()*7)+3);
+
+
+        sum(1,2);
+        
+        
+
+        Rectangle r1 = new Rectangle();
+        System.out.println(r1.calcArea());
+        Rectangle r2 = new Rectangle(6,7);
+        System.out.println(r2.calcArea());
+
+        Circle c1 = new Circle();
+        Circle c2 = new Circle(10);
+        System.out.println(c1.calcArea());
+        System.out.println(c2.calcArea());
+
+        System.out.println(r2.getLength());
+        r2.setLength(30);
+        System.out.println(r2.calcArea());
     }
 }
